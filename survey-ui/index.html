@@ -1,0 +1,55 @@
+﻿<!doctype html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Survey UI</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header class="topbar">
+        <div class="brand">Survey UI</div>
+        <div class="right">
+            <span id="whoami" class="muted"></span>
+            <button id="btnLogout" class="btn ghost hidden">Çıkış</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- LOGIN -->
+        <section id="viewLogin" class="card">
+            <h2>Giriş</h2>
+            <div class="grid2">
+                <div>
+                    <label>Email</label>
+                    <input id="loginEmail" placeholder="admin@test.com" />
+                </div>
+                <div>
+                    <label>Şifre</label>
+                    <input id="loginPassword" type="password" placeholder="123456" />
+                </div>
+            </div>
+            <div class="row">
+                <button id="btnLogin" class="btn primary">Login</button>
+                <span id="loginError" class="error"></span>
+            </div>
+            <p class="muted small">Demo: admin@test.com / 123456 — user@test.com / 123456</p>
+        </section>
+
+        <!-- APP -->
+        <section id="viewApp" class="layout hidden">
+            <aside class="sidebar card">
+                <div class="menuTitle">Menü</div>
+                <nav id="menu"></nav>
+            </aside>
+
+            <section class="content card">
+                <div id="title" class="pageTitle"></div>
+                <div id="content"></div>
+            </section>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

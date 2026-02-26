@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="docker-compose.yml" />
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/survey-ui/">
+    <File Path="survey-ui/app.js" />
+    <File Path="survey-ui/index.html" />
+    <File Path="survey-ui/styles.css" />
+  </Folder>
+  <Project Path="SurveySystem.API/SurveySystem.API.csproj" />
+  <Project Path="SurveySystem.Application/SurveySystem.Application.csproj" />
+  <Project Path="SurveySystem.Domain/SurveySystem.Domain.csproj" />
+  <Project Path="SurveySystem.Infrastructure/SurveySystem.Infrastructure.csproj" />
+</Solution>

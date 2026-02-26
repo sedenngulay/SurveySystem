@@ -1,0 +1,258 @@
+﻿:root {
+    --bg: #0b0f17;
+    --card: #121a27;
+    --border: #22314a;
+    --text: #e8eefc;
+    --muted: #98a8c7;
+    --primary: #4f7cff;
+    --danger: #ff4f6d;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: system-ui,-apple-system,Segoe UI,Roboto,Arial
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text)
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 18px;
+    border-bottom: 1px solid var(--border)
+}
+
+.brand {
+    font-weight: 700
+}
+
+.container {
+    max-width: 1100px;
+    margin: 24px auto;
+    padding: 0 16px
+}
+
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 16px
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 10px
+}
+
+.menuTitle {
+    font-weight: 600;
+    color: var(--muted)
+}
+
+a.menuItem {
+    padding: 10px 10px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: var(--text);
+    border: 1px solid transparent
+}
+
+    a.menuItem:hover {
+        border-color: var(--border);
+        background: rgba(255,255,255,.03)
+    }
+
+    a.menuItem.active {
+        border-color: var(--primary)
+    }
+
+.pageTitle {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 12px
+}
+
+.grid2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px
+}
+
+label {
+    display: block;
+    color: var(--muted);
+    font-size: 12px;
+    margin-bottom: 6px
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: #0e1522;
+    color: var(--text)
+}
+
+textarea {
+    min-height: 90px
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 12px
+}
+
+.btn {
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: #0e1522;
+    color: var(--text);
+    cursor: pointer
+}
+
+    .btn.primary {
+        background: var(--primary);
+        border-color: var(--primary);
+        color: white
+    }
+
+    .btn.danger {
+        background: var(--danger);
+        border-color: var(--danger);
+        color: white
+    }
+
+    .btn.ghost {
+        background: transparent
+    }
+
+.muted {
+    color: var(--muted)
+}
+
+.small {
+    font-size: 12px
+}
+
+.hidden {
+    display: none
+}
+
+.error {
+    color: var(--danger);
+    font-size: 13px
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse
+}
+
+    .table th, .table td {
+        border-bottom: 1px solid var(--border);
+        padding: 10px;
+        text-align: left
+    }
+
+.badge {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 12px
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid var(--border);
+    margin: 14px 0
+}
+/* Modal */
+.modalBackdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+}
+
+.modal {
+    width: min(820px, 100%);
+    max-height: 85vh;
+    overflow: auto;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 12px;
+}
+
+.modalTop {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 8px
+}
+
+.modalTitle {
+    font-weight: 800
+}
+
+.modalBody {
+    padding: 6px 2px
+}
+
+.qblock {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 10px;
+    margin-bottom: 10px;
+    background: rgba(255,255,255,.02)
+}
+
+.qtext {
+    font-weight: 700;
+    margin-bottom: 8px
+}
+
+.opts {
+    display: flex;
+    flex-direction: column;
+    gap: 8px
+}
+
+.opt {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    color: var(--text)
+}
+
+    .opt input {
+        width: auto
+    }
+    
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:900px){.grid2{grid-template-columns:1fr}}
+.box{border:1px solid var(--border);border-radius:12px;padding:10px;background:rgba(255,255,255,.02)}
+.btn.danger{border-color:rgba(255,0,0,.35)}

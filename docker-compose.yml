@@ -1,0 +1,9 @@
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: survey_sql
+    environment:
+      ACCEPT_EULA: "Y"
+      SA_PASSWORD: "Surv3yAppSecure!2026"
+    ports:
+      - "14333:1433"
